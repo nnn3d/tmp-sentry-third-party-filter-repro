@@ -1,0 +1,14 @@
+{
+  "name": "sentry-third-party-filter-repro",
+  "private": true,
+  "scripts": {
+    "build": "next build",
+    "start": "next start -p 3000"
+  },
+  "dependencies": {
+    "@sentry/nextjs": "10.78.0",
+    "next": "15.5.29",
+    "react": "19.2.8",
+    "react-dom": "19.2.8"
+  }
+}
